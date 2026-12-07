@@ -14,7 +14,14 @@ module.exports = {
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)'
       },
+      fontFamily: {
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
       colors: {
+        night: { DEFAULT: '#101D2B', deep: '#0A121C', light: '#1B2E42' },
+        gold: { DEFAULT: '#C5A46D', light: '#D8BD8E', dark: '#8A6A36' },
+        ivory: '#F7F4EE',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

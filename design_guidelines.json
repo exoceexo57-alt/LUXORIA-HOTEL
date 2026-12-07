@@ -1,0 +1,347 @@
+{
+  "project_name": "LUXORIA HOTEL",
+  "agency_portfolio": "BelkaCreator",
+  "app_type": "marketing_site",
+  "version": "1.0.0",
+  "design_archetype": "ARCHETYPE 5: LUXURY (High-End Hospitality & Editorial Contemporary 5-Star)",
+  "language": "fr",
+  "currency": "USD",
+  "disclaimer_notice": "Site vitrine hôtelier fictif conçu pour le portfolio de l'agence créative BelkaCreator. Les réservations sont exclusivement démonstratives et ne constituent aucun engagement réel.",
+  "colors": {
+    "palette": {
+      "bleu_nuit": "#101D2B",
+      "bleu_nuit_deep": "#0A121C",
+      "bleu_nuit_light": "#1B2E42",
+      "or_champagne": "#C5A46D",
+      "or_champagne_light": "#D8BD8E",
+      "or_champagne_dark": "#9E7F4B",
+      "or_champagne_subtle": "rgba(197, 164, 109, 0.12)",
+      "ivoire": "#F7F4EE",
+      "ivoire_surface": "#EFECE3",
+      "blanc": "#FFFFFF",
+      "charcoal_text": "#1E252D",
+      "muted_gold_border": "rgba(197, 164, 109, 0.25)",
+      "glass_night": "rgba(16, 29, 43, 0.82)",
+      "glass_ivory": "rgba(247, 244, 238, 0.88)"
+    },
+    "tokens": {
+      "background": "#101D2B",
+      "surface_light": "#F7F4EE",
+      "surface_card_dark": "#162536",
+      "surface_card_border": "rgba(197, 164, 109, 0.2)",
+      "text_primary_on_dark": "#F7F4EE",
+      "text_secondary_on_dark": "#B0C0D2",
+      "text_accent_gold": "#C5A46D",
+      "text_primary_on_light": "#101D2B",
+      "text_secondary_on_light": "#546476"
+    }
+  },
+  "typography": {
+    "heading_font": "Playfair Display, serif",
+    "body_font": "Inter, sans-serif",
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap",
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-serif font-normal tracking-tight leading-[1.12]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-serif font-normal tracking-tight leading-tight",
+      "card_h3": "text-xl sm:text-2xl font-serif font-medium leading-snug",
+      "sub_heading": "text-lg sm:text-xl font-sans font-light tracking-wide",
+      "eyebrow_label": "text-xs uppercase tracking-[0.25em] font-sans font-semibold text-[#C5A46D]",
+      "body_text": "text-sm sm:text-base font-sans font-normal leading-relaxed",
+      "price_tag": "text-2xl sm:text-3xl font-serif font-semibold text-[#C5A46D]"
+    }
+  },
+  "layout_and_grids": {
+    "container_max_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-20 sm:py-28 lg:py-32",
+    "grid_modes": {
+      "rooms_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8",
+      "services_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8",
+      "gallery_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6",
+      "about_bento": "grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
+    }
+  },
+  "brand_identity": {
+    "name": "LUXORIA HOTEL",
+    "tagline": "Une expérience exceptionnelle commence ici.",
+    "sub_tagline": "Découvrez un univers où élégance, confort et hospitalité se rencontrent.",
+    "signature": "By BelkaCreator Creative Studio",
+    "stars": "★★★★★",
+    "logo_svg": {
+      "description": "Minimalist geometric Monogram L & H in gold hairline stroke, featuring five micro-stars and classic serif typography.",
+      "code_snippet": "<svg viewBox='0 0 160 44' fill='none' xmlns='http://www.w3.org/2000/svg' class='h-9 w-auto'><path d='M10 8V36H24M16 22H32M24 8V36' stroke='#C5A46D' stroke-width='1.5' stroke-linecap='square'/><text x='42' y='24' fill='#F7F4EE' font-family='Playfair Display' font-size='16' letter-spacing='0.2em' font-weight='600'>LUXORIA</text><text x='43' y='34' fill='#C5A46D' font-family='Inter' font-size='7.5' letter-spacing='0.35em' font-weight='500'>GRAND HOTEL</text></svg>"
+    }
+  },
+  "rooms_data": [
+    {
+      "id": "chambre-standard",
+      "name": "Chambre Standard",
+      "subtitle": "Élégance feutrée & quiétude absolue",
+      "price_per_night": 220,
+      "price_display": "$220",
+      "price_note": "Tarif indicatif par nuit (exemple)",
+      "capacity": "2 Adultes",
+      "surface": "32 m²",
+      "image": "https://images.unsplash.com/photo-1792744837464-49d763abcd17?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "amenities": ["Lit Queen Size prestige", "Wi-Fi 6 ultra-rapide", "Douche à l'italienne marbre", "Smart TV 55\"", "Machine Nespresso & Thés fins"],
+      "description": "Un cocon raffiné baigné de lumière naturelle, pensé pour les séjours alliant sérénité et modernité discrète."
+    },
+    {
+      "id": "chambre-deluxe",
+      "name": "Chambre Deluxe",
+      "subtitle": "Vue panoramique & salon de détente",
+      "price_per_night": 380,
+      "price_display": "$380",
+      "price_note": "Tarif indicatif par nuit (exemple)",
+      "capacity": "2 Adultes + 1 Enfant",
+      "surface": "48 m²",
+      "image": "https://images.unsplash.com/photo-1758448755969-8791367cf5c5?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "amenities": ["Balcon privatif vue jardins", "Baignoire îlot sculptée", "Lit King Size avec surmatelas duvet", "Mini-bar gourmand offert", "Service du soir personnalisé"],
+      "description": "Ampleur, matières nobles et baies vitrées majestueuses pour une contemplation intemporelle."
+    },
+    {
+      "id": "suite-executive",
+      "name": "Suite Executive",
+      "subtitle": "Prestige d'affaires & salon privé",
+      "price_per_night": 650,
+      "price_display": "$650",
+      "price_note": "Tarif indicatif par nuit (exemple)",
+      "capacity": "3 Adultes",
+      "surface": "75 m²",
+      "image": "https://images.unsplash.com/photo-1776763018972-588e27bf6511?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "amenities": ["Salon de réception séparé", "Espace bureau avec connectivité dédiée", "Dressing haute couture", "Accès exclusif Lounge VIP", "Check-in privatif en chambre"],
+      "description": "Une suite de maître pensée pour les voyageurs exigeants, alliant productivité sereine et art de vivre opulent."
+    },
+    {
+      "id": "suite-presidentielle",
+      "name": "Suite Présidentielle",
+      "subtitle": "L'apogée du luxe hôtelier contemporain",
+      "price_per_night": 1200,
+      "price_display": "$1,200",
+      "price_note": "Tarif indicatif par nuit (exemple)",
+      "capacity": "4 Personnes",
+      "surface": "140 m²",
+      "image": "https://images.unsplash.com/photo-1791535767743-973782ed3f40?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "amenities": ["Majordome attitré 24/7", "Terrasse avec jacuzzi privatif", "Salle à manger privée 8 couverts", "Cave à champagne sélection grand cru", "Transfert limousine aller-retour"],
+      "description": "Le summum de Luxoria Hotel : des volumes somptueux, des finitions d'exception et un service sur-mesure digne des plus grands palais."
+    }
+  ],
+  "services_data": [
+    {
+      "id": "restaurant-gastronomique",
+      "title": "Restaurant Gastronomique « L'Ambroisie »",
+      "short_desc": "Menu étoilé dirigé par notre chef exécutif, valorisant les terroirs d'exception et accords mets-vins rares.",
+      "hours": "12h00 - 14h30 • 19h30 - 23h00",
+      "icon": "Utensils",
+      "tag": "Gastronomie 5 Étoiles",
+      "image": "https://images.unsplash.com/photo-1651842462716-9829733957b6?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    {
+      "id": "piscine-infinity",
+      "title": "Piscine Infinity & Spa L'Élixir",
+      "short_desc": "Bassin miroir chauffé à débordement entouré de cabanas privatives, hammam traditionnel et soins bien-être.",
+      "hours": "07h00 - 22h00",
+      "icon": "Waves",
+      "tag": "Détente & Sérénité",
+      "image": "https://images.unsplash.com/photo-1561501900-3701fa6a0864?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    {
+      "id": "wifi-haut-debit",
+      "title": "Wi-Fi 6 Haut Débit Dédié",
+      "short_desc": "Connexion symétrique fibre ultra-rapide sécurisée dans l'intégralité du domaine et sur les terrasses.",
+      "hours": "24h/24 sans interruption",
+      "icon": "Wifi",
+      "tag": "Technologie Invisible",
+      "image": null
+    },
+    {
+      "id": "parking-securise",
+      "title": "Parking Sécurisé & Voiturier Privé",
+      "short_desc": "Stationnement souterrain surveillé 24/7 avec service de voiturier et bornes de recharge ultra-rapides pour véhicules électriques.",
+      "hours": "Service 24/7",
+      "icon": "ShieldCheck",
+      "tag": "Confort & Sécurité",
+      "image": null
+    },
+    {
+      "id": "room-service",
+      "title": "Service en Chambre Haute Signature",
+      "short_desc": "Carte gastronomique servie à discrétion dans votre suite par un maître d'hôtel avec mise en place théâtralisée.",
+      "hours": "Disponible 24h/24",
+      "icon": "Clock",
+      "tag": "Privilège Exclusif",
+      "image": null
+    },
+    {
+      "id": "salle-conference",
+      "title": "Salons & Conférences Privilège",
+      "short_desc": "Espaces modulables haute technologie acoustique pour conseils d'administration, sommets et réceptions privées.",
+      "hours": "Sur réservation dédiée",
+      "icon": "Users",
+      "tag": "Événements d'Exception",
+      "image": null
+    }
+  ],
+  "gallery_data": [
+    {
+      "id": "gal-1",
+      "category": "hotel",
+      "title": "Piscine miroir & Façade crépuscule",
+      "image": "https://images.unsplash.com/photo-1628024420612-4640108b4902?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "caption": "Architecture symétrique et reflets crépusculaires sur le grand bassin."
+    },
+    {
+      "id": "gal-2",
+      "category": "chambres",
+      "title": "Suite Prestige & Boiseries nobles",
+      "image": "https://images.unsplash.com/photo-1758448755969-8791367cf5c5?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "caption": "Matières texturées et éclairage d'ambiance sculptural."
+    },
+    {
+      "id": "gal-3",
+      "category": "restaurant",
+      "title": "Salle voûtée du Restaurant L'Ambroisie",
+      "image": "https://images.unsplash.com/photo-1651842462716-9829733957b6?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "caption": "Lustre en cristal de Murano et tables dressées pour le service du soir."
+    },
+    {
+      "id": "gal-4",
+      "category": "detente",
+      "title": "Transats en teck & Palmiers balinais",
+      "image": "https://images.unsplash.com/photo-1549294413-26f195200c16?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "caption": "Espace de quiétude au bord de l'eau sous le soleil d'après-midi."
+    },
+    {
+      "id": "gal-5",
+      "category": "chambres",
+      "title": "Chambre Standard aux tons forêt & laiton",
+      "image": "https://images.unsplash.com/photo-1792744837464-49d763abcd17?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "caption": "Tête de lit en velours émeraude et finitions laiton brossé."
+    },
+    {
+      "id": "gal-6",
+      "category": "detente",
+      "title": "Bassin d'horizon & Vue infinie",
+      "image": "https://images.unsplash.com/photo-1561501900-3701fa6a0864?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "caption": "Coucher de soleil doré sur l'horizon depuis la terrasse principale."
+    },
+    {
+      "id": "gal-7",
+      "category": "hotel",
+      "title": "Promenade au bord du lagon calme",
+      "image": "https://images.unsplash.com/photo-1526786220381-1d21eedf92bf?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "caption": "L'alliance parfaite entre le ciel et la pureté des lignes hôtelières."
+    },
+    {
+      "id": "gal-8",
+      "category": "restaurant",
+      "title": "Dressage de table haute gastronomie",
+      "image": "https://images.unsplash.com/photo-1744776411221-702f2848b0b2?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "caption": "Argenterie fine, verrerie cristalline et nappage immaculé."
+    }
+  ],
+  "motion_and_interactions": {
+    "awwwards_techniques": [
+      {
+        "name": "Masked line-by-line kinetic hero reveal",
+        "description": "Each line of hero title sits in an overflow-hidden wrapper and slides up with easeOutCubic (cubic-bezier(0.16, 1, 0.3, 1)) on page load.",
+        "framer_variant": "variants={{ hidden: { y: '110%', opacity: 0 }, visible: { y: '0%', opacity: 1, transition: { duration: 1.1, ease: [0.16, 1, 0.3, 1] } } }}"
+      },
+      {
+        "name": "Slow Editorial Marquee Ribbon",
+        "description": "Subtle continuous ticker running in warm gold on deep navy: 'LUXORIA GRAND HOTEL • ART DE VIVRE • SUITES D'EXCEPTION • HAUTE GASTRONOMIE • HAVRE DE SÉRÉNITÉ • 5 ÉTOILES CONTEMPORAINES'",
+        "style": "font-serif text-sm tracking-[0.3em] uppercase text-[#C5A46D]/80 py-4 border-y border-[#C5A46D]/20 bg-[#0E1824]"
+      },
+      {
+        "name": "Framer Motion Scroll Stagger",
+        "description": "Stagger children elements (0.12s delta) on entry with viewport={{ once: true, margin: '-80px' }}."
+      },
+      {
+        "name": "Card Hover Glow & Micro-Lift",
+        "description": "Hovering room cards applies subtle -translate-y-2 transform with border gold lighting up to border-[#C5A46D]/60."
+      }
+    ]
+  },
+  "interactive_flows": {
+    "reservation_calculator": {
+      "rules": [
+        "Calculate number of nights = difference between arrival and departure date.",
+        "Default dates: arrival = tomorrow, departure = 3 days later (3 nights).",
+        "Minimum nights: 1 night.",
+        "Formula: Total Price = (room_rate * nights) + optional luxury breakfast (+$35/person/day) or spa pass (+$60/person).",
+        "Display prominent summary badge: 'Nuits calculées : X nuits' and 'Total estimé : $Y USD'.",
+        "Disclaimer badge right below calculation: 'Simulation tarifaire fictive à visée de démonstration.'",
+        "Validation checks: arrival < departure, valid name, valid email, valid phone.",
+        "Submit action: Generates a pre-filled WhatsApp message URL and opens it in new tab (wa.me/?text=...) AND triggers Sonner toast: 'Demande enregistrée (Démonstration) : Notre équipe fictive vous remercie !'"
+      ]
+    },
+    "gallery_lightbox": {
+      "features": [
+        "Category filtering: 'Tous', 'Hôtel', 'Chambres', 'Restaurant', 'Détente'",
+        "Click opens modal with full image, title, caption, counter 'Photo X sur Y'",
+        "Keyboard navigation (ArrowLeft, ArrowRight, Escape)",
+        "Next / Previous buttons with gold arrows"
+      ]
+    },
+    "contact_form": {
+      "features": [
+        "Fields: Nom complet, Email, Téléphone, Sujet, Message",
+        "Simulated submission with loading state (600ms) and Sonner success notification",
+        "Embedded interactive stylized Google Maps iframe for luxury resort location (e.g. Monte-Carlo / Côte d'Azur / Paris 8e)",
+        "Direct contact coordinates (fictional luxury address, phone, email concierge@luxoria-hotel.com)"
+      ]
+    }
+  },
+  "routes_architecture": {
+    "type": "multi_page_with_scroll_to_top",
+    "pages": [
+      {"path": "/", "name": "Accueil", "component": "HomePage"},
+      {"path": "/a-propos", "name": "À propos", "component": "AboutPage"},
+      {"path": "/chambres", "name": "Chambres", "component": "RoomsPage"},
+      {"path": "/services", "name": "Services", "component": "ServicesPage"},
+      {"path": "/galerie", "name": "Galerie", "component": "GalleryPage"},
+      {"path": "/contact", "name": "Contact", "component": "ContactPage"}
+    ]
+  },
+  "data_testid_manifest": {
+    "navbar": "nav-luxoria-header",
+    "nav_link_prefix": "nav-link-",
+    "nav_book_button": "nav-book-now-button",
+    "mobile_menu_toggle": "mobile-menu-toggle-button",
+    "hero_discover_button": "hero-discover-rooms-button",
+    "hero_reserve_button": "hero-reserve-now-button",
+    "room_card_prefix": "room-card-",
+    "room_reserve_button_prefix": "room-reserve-btn-",
+    "gallery_filter_prefix": "gallery-filter-",
+    "gallery_item_prefix": "gallery-item-",
+    "lightbox_modal": "gallery-lightbox-modal",
+    "lightbox_close_btn": "gallery-lightbox-close",
+    "lightbox_next_btn": "gallery-lightbox-next",
+    "lightbox_prev_btn": "gallery-lightbox-prev",
+    "booking_form": "reservation-form",
+    "booking_arrival_input": "booking-arrival-input",
+    "booking_departure_input": "booking-departure-input",
+    "booking_room_select": "booking-room-type-select",
+    "booking_adults_select": "booking-adults-select",
+    "booking_children_select": "booking-children-select",
+    "booking_total_price": "booking-calculated-total-price",
+    "booking_nights_count": "booking-calculated-nights-count",
+    "booking_whatsapp_btn": "booking-submit-whatsapp-btn",
+    "contact_form": "contact-page-form",
+    "contact_submit_btn": "contact-form-submit-btn",
+    "footer": "luxoria-footer",
+    "demo_disclaimer_badge": "demo-disclaimer-notice"
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": {
+    "critical_styling_rules": [
+      "No transparent header: use backdrop-blur-xl bg-[#101D2B]/85 border-b border-[#C5A46D]/20.",
+      "Headings MUST use Playfair Display font-serif with tracking-tight. NEVER use Inter for titles.",
+      "Body text uses Inter with leading-relaxed and crisp contrast.",
+      "Gold color (#C5A46D) is reserved for accents, borders, star ratings, eyebrows and primary CTAs.",
+      "All prices must have explicit '(tarif indicatif démo)' note.",
+      "Never use fake guest reviews as requested by user.",
+      "Footer must display the BelkaCreator portfolio credit and clear fictional disclaimer.",
+      "Add data-testid on every interactive button, link, form input and price display.",
+      "All code must be JavaScript/JSX (.js / .jsx), DO NOT use TypeScript (.tsx)."
+    ]
+  }
+}
